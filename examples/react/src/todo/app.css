@@ -22,3 +22,56 @@ but useful for people who use screen readers */
 .toggle-all-label {
     pointer-events: none;
 }
+
+.theme-toggle {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    padding: 4px 10px !important;
+    border: 1px solid #999 !important;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+body.dark {
+    color-scheme: dark;
+    background: #121212;
+    color: #e6e6e6;
+}
+
+body.dark .todoapp,
+body.dark .todo-list li .edit {
+    background: #1e1e1e;
+}
+
+body.dark .todoapp input::placeholder {
+    color: #8a8a8a;
+}
+
+body.dark .main,
+body.dark .footer,
+body.dark .todo-list li {
+    border-color: #383838;
+}
+
+body.dark .todo-list li label {
+    color: #e6e6e6;
+}
+
+body.dark .todo-list li.completed label {
+    color: #777;
+}
+
+body.dark .toggle-all:checked + label:before {
+    color: #e6e6e6;
+}
+
+body.dark .footer:before {
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.2), 0 8px 0 -3px #1a1a1a, 0 9px 1px -3px rgba(0, 0, 0, 0.2),
+        0 16px 0 -6px #1a1a1a, 0 17px 2px -6px rgba(0, 0, 0, 0.2);
+}
+
+body.dark .info {
+    color: #a0a0a0;
+    text-shadow: none;
+}
